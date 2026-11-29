@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",   # Standard style errors
+    "F",   # Unused imports and undefined variables
+    "I",   # Auto-sort imports alphabetically
+    "B",   # Common Python bug patterns
+    "UP",  # Modern Python syntax upgrades
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
