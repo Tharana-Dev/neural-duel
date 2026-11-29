@@ -1,6 +1,5 @@
 import sys
-import cv2
-import mediapipe as mp
+
 from PySide6.QtWidgets import QApplication, QLabel, QMainWindow
 
 app = QApplication(sys.argv)
